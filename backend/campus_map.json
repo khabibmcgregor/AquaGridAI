@@ -1,0 +1,37 @@
+
+{
+  "map_type": "synthetic_schematic",
+  "description": "Illustrative campus layout, not surveyed coordinates",
+  "zones": [
+    {
+      "zone_id": "Z1",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "zone_id": "Z2",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "zone_id": "Z3",
+      "x": 5,
+      "y": 3
+    },
+    {
+      "zone_id": "Z4",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "zone_id": "Z5",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "zone_id": "Z6",
+      "x": 5,
+      "y": 1
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+
+{
+  "project": "AquaGrid AI",
+  "site": "IIT (ISM) Dhanbad - Synthetic Demonstration",
+  "data_type": "synthetic_demo_not_surveyed",
+  "units": {
+    "area": "m2",
+    "infiltration": "mm/hr",
+    "slope": "percent",
+    "drainage_distance": "m"
+  },
+  "zones": [
+    {
+      "id": "Z1",
+      "name": "Main Road",
+      "surface": "asphalt",
+      "area_m2": 1000,
+      "runoff_coefficient": 0.90,
+      "infiltration_mm_hr": 5,
+      "slope_percent": 1.5,
+      "drainage_distance_m": 25,
+      "available_for_intervention": true
+    },
+    {
+      "id": "Z2",
+      "name": "Parking Area",
+      "surface": "concrete",
+      "area_m2": 1200,
+      "runoff_coefficient": 0.85,
+      "infiltration_mm_hr": 8,
+      "slope_percent": 1.0,
+      "drainage_distance_m": 15,
+      "available_for_intervention": true
+    },
+    {
+      "id": "Z3",
+      "name": "Green Space",
+      "surface": "vegetation",
+      "area_m2": 1500,
+      "runoff_coefficient": 0.25,
+      "infiltration_mm_hr": 35,
+      "slope_percent": 2.0,
+      "drainage_distance_m": 40,
+      "available_for_intervention": true
+    },
+    {
+      "id": "Z4",
+      "name": "Academic Building Surroundings",
+      "surface": "mixed",
+      "area_m2": 900,
+      "runoff_coefficient": 0.70,
+      "infiltration_mm_hr": 12,
+      "slope_percent": 1.2,
+      "drainage_distance_m": 20,
+      "available_for_intervention": true
+    },
+    {
+      "id": "Z5",
+      "name": "Hostel Road",
+      "surface": "asphalt",
+      "area_m2": 1100,
+      "runoff_coefficient": 0.90,
+      "infiltration_mm_hr": 6,
+      "slope_percent": 2.5,
+      "drainage_distance_m": 55,
+      "available_for_intervention": true
+    },
+    {
+      "id": "Z6",
+      "name": "Existing Garden",
+      "surface": "vegetation",
+      "area_m2": 1300,
+      "runoff_coefficient": 0.25,
+      "infiltration_mm_hr": 40,
+      "slope_percent": 1.0,
+      "drainage_distance_m": 30,
+      "available_for_intervention": false
+    }
+  ]
+}
